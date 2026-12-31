@@ -8,6 +8,7 @@ package com.solpyra.common.constant;
 public class RoleName {
 
   // Administrative roles
+  public static final String OWNER = "OWNER";
   public static final String ADMIN = "ADMIN";
   public static final String MANAGER = "MANAGER";
 
@@ -24,7 +25,7 @@ public class RoleName {
    */
   public static boolean isValid(String role) {
     if (role == null) return false;
-    return role.equals(ADMIN) || role.equals(MANAGER) ||
+    return role.equals(OWNER) || role.equals(ADMIN) || role.equals(MANAGER) ||
            role.equals(USER) || role.equals(FLORIST) || role.equals(SALE);
   }
 
